@@ -51,6 +51,7 @@ Industry of a blockchain application is defined by the one that is changed the m
 - [IOTA](http://www.iotatoken.com) - Decentralized Internet of Things token on blockless blockchain.
 - [Machinomy](http://machinomy.com) - Distributed platform for IoT micropayments.
 - [Project Oaken](https://www.projectoaken.com) - IoT blockchain platform.
+- [RustChain](https://github.com/Scottcjn/Rustchain) - Blockchain infrastructure rewarding vintage hardware through Proof of Antiquity consensus. DePIN network where older devices earn more mining rewards.
 - [Slock.it](https://slock.it) - Ethereum-based platform for building Shared Things.
 
 
