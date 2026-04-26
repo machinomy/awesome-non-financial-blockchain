@@ -84,6 +84,7 @@ Industry of a blockchain application is defined by the one that is changed the m
 - [Non Financial Uses of Blockchain Technology](https://www.youtube.com/watch?v=GGCHaphRjoM) - Presentation of non-financial uses of blockchain at Fintech Week 2016.
 
 
+- [RustChain](https://github.com/Scottcjn/RustChain) - Proof-of-Antiquity blockchain where vintage hardware earns higher mining rewards.
 ## License
 
 [![CC0](http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
